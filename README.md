@@ -1,4 +1,3 @@
-
 ## 🗂️ Overview
 
 HardNet is a blockchain-based registry system for tokenized open-source hardware designs. It provides immutable design ownership, verification, and licensing capabilities for hardware creators and users.
